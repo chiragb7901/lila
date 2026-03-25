@@ -2,12 +2,13 @@
   "name": "tictactoe-nakama",
   "version": "1.0.0",
   "scripts": {
-    "build": "npx tsc"
+    "build": "npx tsc --noEmit && node build.mjs"
   },
   "dependencies": {
     "nakama-runtime": "github:heroiclabs/nakama-common"
   },
   "devDependencies": {
+    "esbuild": "^0.27.4",
     "typescript": "^5.0.0"
   }
 }

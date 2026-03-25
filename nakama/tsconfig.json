@@ -1,17 +1,19 @@
 {
   "compilerOptions": {
     "target": "ES2020",
-    "module": "CommonJS",
+    "module": "ESNext",
     "strict": true,
     "esModuleInterop": true,
     "outDir": "./build",
     "rootDir": "./src",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "sourceMap": false,
     "declaration": false,
     "noImplicitAny": true,
-    "typeRoots": ["./node_modules"]
+    "types": [],
+    "skipLibCheck": true
   },
+  "files": ["node_modules/nakama-runtime/index.d.ts"],
   "include": ["src/**/*"],
   "exclude": ["node_modules", "build"]
 }

@@ -10,7 +10,8 @@ import {
 } from "./match_handler";
 import { rpcFindMatch, rpcGetLeaderboard, rpcGetStats } from "./rpcs";
 
-const InitModule: nkruntime.InitModule = function (
+// Declared as function (not const) so it's hoisted as a global in Nakama's runtime
+function InitModule(
   ctx: nkruntime.Context,
   logger: nkruntime.Logger,
   nk: nkruntime.Nakama,
@@ -48,4 +49,4 @@ const InitModule: nkruntime.InitModule = function (
   });
 
   logger.info("Tic-Tac-Toe server module initialized successfully");
-};
+}
