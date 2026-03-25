@@ -1,0 +1,131 @@
+.app {
+  min-height: 100vh;
+  background: #1a1a2e;
+  color: #eee;
+}
+
+.error-toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #e74c3c;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(231, 76, 60, 0.4);
+  z-index: 1000;
+  cursor: pointer;
+  animation: slideDown 0.3s ease;
+  max-width: 90%;
+  text-align: center;
+}
+
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.menu-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.menu-card {
+  background: #16213e;
+  border-radius: 16px;
+  padding: 48px 32px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.menu-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #16a085;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.menu-subtitle {
+  font-size: 16px;
+  color: #999;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mode-button {
+  background: #1a1a2e;
+  border: 2px solid rgba(22, 160, 133, 0.3);
+  border-radius: 12px;
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.mode-button:hover {
+  border-color: #16a085;
+  background: rgba(22, 160, 133, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(22, 160, 133, 0.3);
+}
+
+.mode-button:active {
+  transform: translateY(0);
+}
+
+.mode-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.mode-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #eee;
+  margin-bottom: 8px;
+}
+
+.mode-description {
+  font-size: 14px;
+  color: #999;
+}
+
+@media (max-width: 400px) {
+  .menu-card {
+    padding: 32px 24px;
+  }
+
+  .menu-title {
+    font-size: 28px;
+  }
+
+  .mode-button {
+    padding: 20px;
+  }
+
+  .mode-icon {
+    font-size: 40px;
+  }
+
+  .mode-name {
+    font-size: 18px;
+  }
+}

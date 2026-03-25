@@ -1,0 +1,166 @@
+.result-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.result-container {
+  width: 100%;
+  max-width: 480px;
+}
+
+.result-card {
+  background: #16213e;
+  border-radius: 16px;
+  padding: 48px 32px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 3px solid transparent;
+  margin-bottom: 24px;
+}
+
+.result-card.result-win {
+  border-color: #16a085;
+  background: linear-gradient(135deg, #16213e 0%, rgba(22, 160, 133, 0.2) 100%);
+  animation: winPulse 2s ease-in-out infinite;
+}
+
+.result-card.result-draw {
+  border-color: #f39c12;
+  background: linear-gradient(135deg, #16213e 0%, rgba(243, 156, 18, 0.1) 100%);
+}
+
+.result-card.result-loss {
+  border-color: #e74c3c;
+  background: linear-gradient(135deg, #16213e 0%, rgba(231, 76, 60, 0.1) 100%);
+}
+
+.result-mark {
+  font-size: 120px;
+  font-weight: bold;
+  margin-bottom: 24px;
+  animation: scaleInBig 0.6s ease;
+}
+
+.result-mark.mark-x {
+  color: #e74c3c;
+  text-shadow: 0 0 30px rgba(231, 76, 60, 0.6);
+}
+
+.result-mark.mark-o {
+  color: #ecf0f1;
+  text-shadow: 0 0 30px rgba(236, 240, 241, 0.6);
+}
+
+.result-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  animation: fadeInUp 0.6s ease 0.2s both;
+}
+
+.result-win .result-title {
+  color: #16a085;
+}
+
+.result-draw .result-title {
+  color: #f39c12;
+}
+
+.result-loss .result-title {
+  color: #e74c3c;
+}
+
+.result-points {
+  font-size: 24px;
+  font-weight: bold;
+  color: #eee;
+  animation: fadeInUp 0.6s ease 0.3s both;
+}
+
+.loading-leaderboard {
+  text-align: center;
+  padding: 24px;
+  color: #999;
+  font-size: 16px;
+}
+
+.play-again-button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #16a085;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease 0.4s both;
+}
+
+.play-again-button:hover {
+  background: #1abc9c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(22, 160, 133, 0.4);
+}
+
+.play-again-button:active {
+  transform: translateY(0);
+}
+
+@keyframes scaleInBig {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes winPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(22, 160, 133, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(22, 160, 133, 0.6);
+  }
+}
+
+@media (max-width: 400px) {
+  .result-mark {
+    font-size: 96px;
+  }
+
+  .result-title {
+    font-size: 28px;
+  }
+
+  .result-points {
+    font-size: 20px;
+  }
+
+  .result-card {
+    padding: 32px 24px;
+  }
+}

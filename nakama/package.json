@@ -1,0 +1,13 @@
+{
+  "name": "tictactoe-nakama",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npx tsc"
+  },
+  "dependencies": {
+    "nakama-runtime": "github:heroiclabs/nakama-common"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
